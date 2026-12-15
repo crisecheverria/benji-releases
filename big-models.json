@@ -7,6 +7,7 @@
    "name": "Qwen4-35B-A3B",
    "license": "Apache-2.0",
    "tagline": "Stronger agentic tool-use & factual knowledge \u00b7 heavier disk & slower prefill",
+   "about": "The best at using tools and knowing things: what Benji leans on to build and fix. Slower to start answering.",
    "modelId": "qwen4-35b-a3b",
    "picks": [
     [
@@ -43,6 +44,7 @@
    "name": "Inkling-2-Mini",
    "license": "Apache-2.0",
    "tagline": "Fastest & nimble \u00b7 4-bit DSpark drafter \u00b7 strong coding & reasoning",
+   "about": "Very fast, and strong at code and maths. A little less knowledge than Qwen4.",
    "modelId": "inkling-2-mini",
    "picks": [
     [
